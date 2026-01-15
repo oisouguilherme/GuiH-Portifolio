@@ -28,7 +28,7 @@ export function Experiencia() {
     {
       title: "Desenvolvedor Full Stack",
       company: "Go On Ad Desk",
-      period: "Jan 2022 · Atual",
+      period: "2022 · 2025",
       description:
         "Atuação contínua na manutenção, sustentação e evolução de uma plataforma SaaS empresarial de grande porte voltada à gestão de publicidade e marketing digital.",
       highlights: [

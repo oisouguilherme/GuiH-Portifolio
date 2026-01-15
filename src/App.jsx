@@ -28,7 +28,7 @@ function App() {
       <FaixaEXP />
       <CardSobreMim />
       <Experiencia />
-      <Projetos />
+      {/* <Projetos /> */}
       <Conhecimentos />
       <Networking />
       <Footer />
